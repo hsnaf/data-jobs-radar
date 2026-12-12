@@ -81,3 +81,16 @@
 |71 | **Trademo** | https://www.trademo.com/ | DS · DA · AI · ML · NLP · GenAI · LLM · Python · SQL · RAG · Analytics | 0–2 YOE · 2–5 YOE · 5+ YOE · India · Gurugram · Remote |
 |72 | **MetLife** | https://www.metlife.com/ | DS · DA · AI · ML · GenAI · Analytics · Data Engineering · NLP | 0–2 YOE · 2–5 YOE · 5+ YOE · India · Hyderabad · Pune · Noida · Hybrid |
 |73 | **GlobalData** | https://www.globaldata.com/ | DS · DA · AI · ML · GenAI | 0–2 YOE · 2–5 YOE · 5+ YOE · India · Hyderabad · Bengaluru · Gurugram |
+| 74 | **Data Foundry** | [Indeed jobs](https://in.indeed.com/cmp/Datafoundry/jobs) | DS, DE, AI, ML | Fresher, Internship | India: Bengaluru, Hyderabad |
+| 75 | **Analyttica** | [AmbitionBox jobs](https://ambitionbox.com/jobs/analyttica-datalab-jobs-cmp) | AI, ML, GenAI, Data Analytics | Internship, 2-5 YOE | India: Bengaluru |
+| 76 | **Valiance Solutions** | [Wellfound jobs](https://wellfound.com/company/valiance-solutions) | DS, DE, AI, ML, GenAI | 0-2, 2-5, 5+ YOE | India: Noida, Gurugram, Bengaluru |
+| 77 | **CellStrat** | [cellstrat.com/careers](https://cellstrat.com/careers) | DS, GenAI, DE, AI/ML Architecture | Internship, 2+, 5+ YOE | India: Bengaluru |
+| 78 | **DataVinci** | [Internshala careers](https://internshala.com/company/datavinci-private-limited-1574060550/careers/) | DS, DA | Internship, 2+ YOE | India: Pune |
+| 79 | **Factacy AI** | [Internshala careers](https://internshala.com/company/factacy-ai-1675842607/careers/) | DS, DE, DA | Internship, 2+ YOE | India: Gurugram |
+| 80 | **Galytix** | [galytix.com/gx-jobs-list](https://galytix.com/gx-jobs-list/) | DS, DE, DA, AI Full Stack | 1-3 YOE | India: Gurugram |
+| 81 | **Evalueserve** | [evalueserve.com/jobs](https://www.evalueserve.com/jobs/) | DA, GenAI, Consultant | Entry, Mid, Senior level | India: Bengaluru, Gurugram |
+| 82 | **Mercer** | [Glassdoor jobs](https://www.glassdoor.co.in/Jobs/-Jobs-E35818.htm) | DS, DA, AI, ML, Analytics | 0-2, 2-5, 5+ YOE | India |
+| 83 | **Blue Matter** | [Official job portal](https://bluematterconsulting.applytojob.com/apply) | DA, Consulting, AI Full Stack | 4-6 YOE | India: Gurugram, Pune, Mumbai |
+| 84 | **Mobiloitte** | [Software Engineer (JOB000016)](https://www.mobiloitte.com/careers/JOB000016) | Software Engineer, AI Full Stack, DS | Internship, 2+ YOE | India: Delhi |
+| 85 | **Acuitas360** | [acuitas360.com](https://www.acuitas360.com/) | DA, AI Full Stack | Internship | Not given |
+| 86 | **Applied Materials** | [Careers page](https://www.appliedmaterials.com/in/en/careers.html) | DS | 4+ YOE | India: Bengaluru, Chennai |
